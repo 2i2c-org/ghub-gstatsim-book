@@ -37,8 +37,17 @@ jobs:
           node-version: 24.x
       - name: Install MyST
         run: npm install -g mystmd
+      - uses: 2i2c-org/binderbot@action-v1
+        if: ${{ vars.execute_notebooks }}
+        with:
+          hub-url: https://mybinder.org/
+      - name: Build HTML Assets with execution
+        if: ${{ vars.execute_notebooks }}
+        run: myst build --html --execute
       - name: Build HTML Assets
+        if: ${{ ! vars.execute_notebooks }}
         run: myst build --html
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
