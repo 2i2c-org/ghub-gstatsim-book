@@ -13,7 +13,8 @@ project:
   github: 2i2c-org/ghub-gstatsim-book
   binder: &binder https://mybinder.org
   jupyter:
-    binder: *binder
+    binder: 
+      url: *binder
   numbering:
     figure:
       continue: true
