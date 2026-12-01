@@ -1,0 +1,30 @@
+version: 1
+project:
+  title: GStatSim
+  authors:
+    - name: (Emma) Mickey MacKie
+    - name: Michael Field
+    - name: Lijing Wang
+    - name: (Zhen) David Yin
+    - name: Nathan Schoedl
+    - name: Matthew Hibbs
+    - name: Mirko Malicke
+  copyright: '2023'
+  github: GatorGlaciology/GStatSim
+  toc:
+    - file: index.md
+    - file: demos/1_Experimental_Variogram.ipynb
+    - file: demos/2_Variogram_model.ipynb
+    - file: demos/3_Simple_kriging_and_ordinary_kriging.ipynb
+    - file: demos/4_Sequential_Gaussian_Simulation.ipynb
+    - file: demos/5_Variogram_interpolation_comparison.ipynb
+    - file: demos/6_interpolation_with_anisotropy.ipynb
+    - file: demos/7_non-stationary_SGS_example1.ipynb
+    - file: demos/8_non-stationary_SGS_example2.ipynb
+    - file: demos/9_interpolation_with_a_trend.ipynb
+    - file: demos/10_cokriging_and_cosimulation_MM1.ipynb
+site:
+  options:
+    logo: GatorGlaciologyLogo-01.jpg
+    folders: true
+  template: book-theme
