@@ -4,7 +4,7 @@ GStatSim is a Python package specifically designed for geostatistical interpolat
 
 See our GitHub repository here: https://github.com/GatorGlaciology/GStatSim
 
-See our paper here: https://doi.org/10.5194/gmd-16-3765-2023 
+See our paper here: https://doi.org/10.5194/gmd-16-3765-2023
 
 In its current state, the demos focus on the geostatistical simulation of subglacial topography. However, these protocols could be applied to a number geoscientific topics.
 
@@ -32,6 +32,7 @@ MacKie, E. J., Field, M., Wang, L., Yin, Z., Schoedl, N., Hibbs, M., & Zhang, A.
 
 or
 
+```bibtex
 @article{mackie2023gstatsim,
   title={GStatSim V1. 0: a Python package for geostatistical interpolation and conditional simulation},
   author={MacKie, Emma J and Field, Michael and Wang, Lijing and Yin, Zhen and Schoedl, Nathan and Hibbs, Matthew and Zhang, Allan},
@@ -42,6 +43,7 @@ or
   year={2023},
   publisher={Copernicus Publications G{\"o}ttingen, Germany}
 }
+```
 
 ## Datasets
 
@@ -49,14 +51,12 @@ The demos use radar bed measurements from the Center for the Remote Sensing of I
 
 CReSIS. 2020. Radar depth sounder, Lawrence, Kansas, USA. Digital Media. http://data.cresis.ku.edu/.
 
-
 ## Acknowledgments
 
 This work was supported by the Earth Sciences Information Partners (ESIP) Lab and the National Science Foundation (NSF) GeoSMART program.
 
-
 ## Functionalities
 
 ```{tableofcontents}
-```
 
+```
