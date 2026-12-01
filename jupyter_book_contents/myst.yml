@@ -11,6 +11,9 @@ project:
     - name: Mirko Malicke
   copyright: '2023'
   github: GatorGlaciology/GStatSim
+  numbering:
+    figure:
+      continue: true
   toc:
     - file: index.md
     - file: demos/1_Experimental_Variogram.ipynb
