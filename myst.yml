@@ -10,7 +10,7 @@ project:
     - name: Matthew Hibbs
     - name: Mirko Malicke
   copyright: '2023'
-  github: GatorGlaciology/GStatSim
+  github: 2i2c-org/ghub-gstatsim-book
   binder: &binder https://mybinder.org
   jupyter:
     binder: *binder
