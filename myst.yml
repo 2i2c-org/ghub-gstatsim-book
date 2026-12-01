@@ -11,6 +11,7 @@ project:
     - name: Mirko Malicke
   copyright: '2023'
   github: GatorGlaciology/GStatSim
+  binder: https://mybinder.org
   numbering:
     figure:
       continue: true
