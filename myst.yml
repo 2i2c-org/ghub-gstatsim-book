@@ -1,6 +1,8 @@
 version: 1
 project:
   title: GStatSim
+  thumbnail: GatorGlaciologyLogo-01.jpg
+  description: A Python package specifically designed for geostatistical interpolation and simulation
   authors:
     - name: (Emma) Mickey MacKie
     - name: Michael Field
@@ -9,11 +11,11 @@ project:
     - name: Nathan Schoedl
     - name: Matthew Hibbs
     - name: Mirko Malicke
-  copyright: '2023'
+  copyright: "2023"
   github: 2i2c-org/ghub-gstatsim-book
   binder: &binder https://mybinder.org
   jupyter:
-    binder: 
+    binder:
       url: *binder
   numbering:
     figure:
